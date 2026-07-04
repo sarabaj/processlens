@@ -2,13 +2,19 @@
 
 ProcessLens is a Streamlit dashboard for analyzing process cycle time and identifying bottlenecks in sequential workflows.
 
-The app works with event logs that contain `case_id`, `stage`, and `timestamp` columns. It calculates how long each case spends in every stage, summarizes the results, and highlights the slowest stage in the process.
+The app works with event logs that contain `case_id`, `stage`, and `timestamp` columns. It calculates how long each case spends in every stage, summarizes workflow performance, and highlights the slowest stage in the process.
+
+## Live Demo
+
+The app is deployed on Streamlit Cloud:
+
+https://processlens-sarabaj.streamlit.app
 
 ## Overview
 
 Many operational workflows move through repeated stages, such as support tickets, approvals, order fulfillment, or internal requests. When delays happen, it can be difficult to identify which step is causing the slowdown.
 
-ProcessLens helps analyze this by converting timestamped process events into clear metrics and visualizations.
+ProcessLens helps analyze this by converting timestamped process events into clear metrics and visualizations that support process improvement decisions.
 
 ## Features
 
@@ -18,7 +24,7 @@ ProcessLens helps analyze this by converting timestamped process events into cle
 - Show average, median, and maximum stage duration
 - Display total cycle time distribution
 - Provide a simple insight summary
-- Includes a sample generated dataset for testing
+- Include a sample generated dataset for testing
 
 ## Tech Stack
 
@@ -26,6 +32,7 @@ ProcessLens helps analyze this by converting timestamped process events into cle
 - Streamlit
 - Pandas
 - Plotly
+- Streamlit Cloud
 
 ## Dataset Format
 
@@ -61,7 +68,7 @@ processlens/
 └── README.md
 ```
 
-## How to Run
+## How to Run Locally
 
 Install the requirements:
 
@@ -87,6 +94,15 @@ The app will open locally in the browser, usually at:
 http://localhost:8501
 ```
 
+## Deployment
+
+This project is deployed using Streamlit Cloud.  
+The deployment connects directly to the GitHub repository and runs the main Streamlit file:
+
+```text
+app.py
+```
+
 ## Main Files
 
 | File | Purpose |
@@ -107,4 +123,4 @@ http://localhost:8501
 
 ## Purpose
 
-This project was created to practice operations analytics, process bottleneck detection, dashboard development, and data visualization using Python.
+This project was created to practice operations analytics, process bottleneck detection, dashboard development, cloud deployment, and data visualization using Python.
